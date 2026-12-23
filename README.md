@@ -87,7 +87,6 @@ Put your paired images in two folders, `high/` (normal light) and `low/` (low li
 
 ```
 ├── Vlg_zero (1).ipynb        # Final notebook: data prep, model, training, evaluation
-├── model.pth                 # Saved model weights
 ├── VLG SUMMER PROJECT.pdf    # Project report
 └── README.md
 ```
